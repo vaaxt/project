@@ -27,7 +27,7 @@
     margin: 20px 0;
 }
 
-/* TAB SLIDER */
+/* TAB SLIDER
 
 .tab_slider {
     background: white;
@@ -87,6 +87,137 @@
     margin-top: 50px;
 }
 
+
+
+
+/* Общий блок табов */
+.tab_slider {
+    background: #ffffff;
+    padding-top: 100px;
+    padding-bottom: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.inner_tab_slider {
+    margin-top: 50px;
+}
+
+/* Блок с контентом и табами */
+.tab_contents_block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+/* Каждая карточка */
+.tab_content_block {
+    width: 400px; 
+    max-width: 90vw; 
+    border: 2px solid var(--orange);
+    border-radius: 10px;
+    text-align: center;
+    display: none; 
+    padding: 20px;
+    background-color: #ffffff;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Активная карточка */
+.tab_content_block.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Изображение */
+.tab_content_block img {
+    width: 100%;
+    max-height: 300px; 
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Подпись под картинкой */
+.tab_content_block p {
+    padding-top: 30px;
+    color: #5D3FD3;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Таб-меню */
+.tab_content_items {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Каждая кнопка таба */
+.tab_content_item {
+    padding-top: 10px;
+    color: white;
+    border: 2px solid var(--orange);
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    /* transition: all 0.2s ease; */
+    width: 110px;
+    height: 50px;
+    text-align: center;
+}
+
+.tab_content_item {
+    background-color: rgb(175, 172, 219);
+    color: white;
+    font-size: 18px;
+    border: 0px solid transparent;
+}
+
+.tab_content_item:hover{
+    font-weight: bold;
+    color: white;
+    background-color: #6a61ce;
+}
+
+
+/* Активный таб */
+.tab_content_item_active {
+    background: var(--orange);
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    border: 2px solid white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*------CARD SWITCHER------*/
 
 .card_switcher {
@@ -121,7 +252,26 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-}
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /*-------CONVERTER--------*/
